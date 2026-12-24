@@ -19,3 +19,9 @@ No private source or assets have been migrated. No reference repository has been
 - Added project-owned widget smoke test in `5915105293a3d8a257b40f0868a92443511722cb` targeting WorkerApp, demo label and inspection navigation. No reference source copied.
 - Repair is committed but runtime verification pending; no workflow run was returned for the repair commit at first check. No APK claim.
 - Verified complete phase count: 0/17 against full exit gates. Next: check repair CI, resolve remaining failures, inventory API scaffold and prioritize database/auth gates. Public destination; no private material transfer.
+
+## 2026-12-24 — Phase 02A API smoke validation
+- Flutter repair push CI run 51266626540 returned success; physical device validation remains pending.
+- Added API health contract and unknown-route regression tests in e8277a940de297e34840c3b337717fc0ca5be4db. Local isolated reproduction of API source and tests: 2 passed (0.29s); not a full repository build.
+- Added Python 3.12 API CI workflow in da39e6aa77c4d6bd2ff1593ab28020e400039a8a; remote CI outcome pending at write time.
+- Full phase count remains 0/17. Next: confirm API CI, implement database migrations and auth/RBAC with integration tests. No production or APK readiness claim; no reference material transferred.
