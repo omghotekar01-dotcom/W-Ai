@@ -25,3 +25,10 @@ No private source or assets have been migrated. No reference repository has been
 - Added API health contract and unknown-route regression tests in e8277a940de297e34840c3b337717fc0ca5be4db. Local isolated reproduction of API source and tests: 2 passed (0.29s); not a full repository build.
 - Added Python 3.12 API CI workflow in da39e6aa77c4d6bd2ff1593ab28020e400039a8a; remote CI outcome pending at write time.
 - Full phase count remains 0/17. Next: confirm API CI, implement database migrations and auth/RBAC with integration tests. No production or APK readiness claim; no reference material transferred.
+
+## 2026-12-28 — API MVP workflow implementation
+- Replaced the health-only API bootstrap with a SQLite-backed task-run workflow.
+- Added task-pack discovery, task-run creation, observations, consented evidence metadata, demo temperature verification, submission, supervisor review and evidence-linked reports.
+- Added development bearer-role gates and explicit demo-only labels.
+- Added workflow and cross-role tests. Local result: 5 API tests passed.
+- Flutter CI and physical device validation remain pending. Production OIDC, private object storage, speech, vision, telemetry and hardware validation remain external or not implemented.
